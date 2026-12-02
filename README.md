@@ -92,19 +92,19 @@ Key implementations include:
 
 ### Executive Overview
 
-<img width="1148" height="650" alt="Retail Sales and Inventory Dashboard" src="[https://github.com/user-attachments/assets/59392aea-7fcf-4757-a336-dafc9176a57c](https://github.com/user-attachments/assets/59392aea-7fcf-4757-a336-dafc9176a57c)" />
+<img width="1148" height="650" alt="Executive Overview Dashboard" src="https://github.com/user-attachments/assets/59392aea-7fcf-4757-a336-dafc9176a57c" />
 
 ### Sales Performance
 
-<img width="1136" height="650" alt="Sales Performance Dashboard" src="[https://github.com/user-attachments/assets/1ef79b79-576a-47ac-ac57-83a334c7c684](https://github.com/user-attachments/assets/1ef79b79-576a-47ac-ac57-83a334c7c684)" />
+<img width="1136" height="650" alt="Sales Performance Dashboard" src="https://github.com/user-attachments/assets/1ef79b79-576a-47ac-ac57-83a334c7c684" />
 
 ### Inventory Analysis
 
-<img width="1146" height="592" alt="Inventory Analysis Dashboard" src="[https://github.com/user-attachments/assets/216e2c56-2830-4b46-815d-6c8ee38703e2](https://github.com/user-attachments/assets/216e2c56-2830-4b46-815d-6c8ee38703e2)" />
+<img width="1146" height="592" alt="Inventory Analysis Dashboard" src="https://github.com/user-attachments/assets/216e2c56-2830-4b46-815d-6c8ee38703e2" />
 
 ### Business Insights
 
-<img width="1100" height="618" alt="Business Insights and Recommendations" src="[https://github.com/user-attachments/assets/b5b442b5-d65e-4111-b8a6-356a8a6fff5d](https://github.com/user-attachments/assets/b5b442b5-d65e-4111-b8a6-356a8a6fff5d)" />
+<img width="1100" height="618" alt="Business Insights Dashboard" src="https://github.com/user-attachments/assets/b5b442b5-d65e-4111-b8a6-356a8a6fff5d" />
 
 ## 💡 Key Results / Insights
 
