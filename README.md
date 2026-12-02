@@ -4,6 +4,27 @@
 
 This project uses Python, SQL Server, and Power BI to analyze retail sales and inventory data, turning raw data into actionable insights on sales performance, profitability, store operations, and inventory risk.
 
+## 📑 Table of Contents
+
+1. [Project Overview](#-project-overview)
+2. [Business Problem](#-business-problem)
+3. [Tech Stack & Tools](#️-tech-stack--tools)
+4. [Dataset](#-dataset)
+   - [Data Preparation](#data-preparation)
+   - [Analytical Assumptions and Limitations](#analytical-assumptions-and-limitations)
+5. [Methodology / Workflow](#-methodology--workflow)
+6. [SQL Implementation](#️-sql-implementation)
+7. [Dashboard Preview](#️-dashboard-preview)
+   - [Executive Overview](#executive-overview)
+   - [Sales Performance](#sales-performance)
+   - [Inventory Analysis](#inventory-analysis)
+   - [Business Insights](#business-insights)
+8. [Key Results / Insights](#-key-results--insights)
+9. [Recommendations](#-recommendations)
+10. [How to Reproduce](#️-how-to-reproduce)
+11. [Future Improvements](#-future-improvements)
+12. [License and Data Attribution](#-license-and-data-attribution)
+
 ## 🎯 Business Problem
 
 Retail managers often struggle to balance maximizing sales with maintaining healthy inventory levels. This dashboard addresses critical questions:
@@ -17,12 +38,12 @@ Where are the inventory risks (low stock/out of stock) located?
 ## 🛠️ Tech Stack & Tools
 
 *   **Python (Pandas, NumPy):** Profiled missing values and performed data cleaning. 
-*   **SQL Server:** Data extraction, aggregation, and data validation (using dedicated data-quality checks). Additionally, implemented core feature engineering—calculating profit margins and classifying stock status through SQL views. Stock status thresholds are defined as: 0 = Out of Stock, 1–10 = Low Stock, and above 10 = In Stock.
+*   **SQL Server:** Data extraction, aggregation, validation, calculation of sales metrics and inventory status classification through reusable SQL views. Stock status thresholds are defined as: 0 = Out of Stock, 1–10 = Low Stock, and above 10 = In Stock.
 *    **Power BI:** Data modelling, DAX measures and interactive dashboard design.
 
 ## 📊 Dataset
 
-- **Source: ** [Maven Analytics – Mexico Toy Sales Dataset]\([https://mavenanalytics.io/data-playground](https://mavenanalytics.io/data-playground))
+- **Source:** [Maven Analytics – Mexico Toy Sales Dataset](https://mavenanalytics.io/data-playground)
 - **Date range:** January 2022 – September 2023.
 - **Size:** 4 CSV files containing Products, Stores, Sales and Inventory data. 
 - The project utilizes four main tables. Data preparation included profiling missing values and cleaning data in Python before ingesting into SQL Server.
@@ -62,8 +83,8 @@ Preparation included:
 1. Imported raw retail sales and inventory data.
 2. Cleaned and prepared the datasets in Python, including text standardisation, date conversion and data type checks.
 3. Used SQL Server to perform data-quality checks, calculate sales and inventory metrics, and create reusable analytical views.
-4. Connected Power BI to SQL Server, configured the data model, developed DAX measures and designed interactive dashboards.
-5. Designed interactive dashboards for overview, sales performance, and inventory analysis.
+4. Connected Power BI to SQL Server, configured the data model and developed DAX measures.
+5. Designed interactive dashboards for executive overview, sales performance and inventory analysis.
 6. Documented business insights and recommendations.
 
 ## 🗄️ SQL Implementation
@@ -73,7 +94,7 @@ prepare reusable analytical datasets.
 
 Key implementations include:
 
-- Relational database design with primary and foreign keys.
+- Relational database design with primary keys and linked sales/inventory records.
 - Data-quality checks for missing identifiers and duplicate records.
 - Sales performance analysis by product, category and store.
 - Inventory status classification and stock-level analysis.
@@ -138,7 +159,7 @@ cd Retail-Sales-Inventory-Analysis
 
 ### 2. Obtain the dataset
 
-Download the Mexico Toy Sales dataset from [Maven Analytics Data Playground]\([https://mavenanalytics.io/data-playground](https://mavenanalytics.io/data-playground)).
+Download the Mexico Toy Sales dataset from [Maven Analytics – Mexico Toy Sales Dataset](https://mavenanalytics.io/data-playground)
 
 Place the required CSV files in the appropriate data directory, following the instructions in `data/README.md`.
 
