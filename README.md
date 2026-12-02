@@ -1,9 +1,5 @@
 # 🛍️ Retail Sales and Inventory Management Analysis
 
-## 📌 Project Overview
-
-This project uses Python, SQL Server, and Power BI to analyze retail sales and inventory data, turning raw data into actionable insights on sales performance, profitability, store operations, and inventory risk.
-
 ## 📑 Table of Contents
 
 1. [Project Overview](#-project-overview)
@@ -24,6 +20,12 @@ This project uses Python, SQL Server, and Power BI to analyze retail sales and i
 10. [How to Reproduce](#️-how-to-reproduce)
 11. [Future Improvements](#-future-improvements)
 12. [License and Data Attribution](#-license-and-data-attribution)
+
+## 📌 Project Overview
+
+This retail data analysis project aims to uncover insights into sales performance, profitability, and inventory management using the Mexico Toy Sales dataset, which contains sales and inventory information across multiple products and stores from January 2022 to September 2023.
+
+My primary goal is to explore the dataset through data profiling, cleaning, and analysis to identify sales trends, top-performing products and stores, and potential inventory risks. Using Python, SQL Server, and Power BI, I transform raw retail data into meaningful insights that can support better business decisions and improve inventory planning.
 
 ## 🎯 Business Problem
 
