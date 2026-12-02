@@ -204,4 +204,4 @@ The dataset remains the property of its respective owner or rights holder and is
 This repository does not claim ownership of the original dataset. Please refer to the original dataset source for access, attribution and redistribution requirements.
 
 ### Disclaimer
-This project was developed for educational and portfolio purposes. The analysis and recommendations are based on the available dataset and should not be interpreted as actual business performance reports from any company.=
+This project was developed for educational and portfolio purposes. The analysis and recommendations are based on the available dataset and should not be interpreted as actual business performance reports from any company.
