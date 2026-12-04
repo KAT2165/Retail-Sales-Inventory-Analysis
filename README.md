@@ -123,13 +123,43 @@ Key implementations include:
 
 <img width="1136" height="650" alt="Sales Performance Dashboard" src="https://github.com/user-attachments/assets/1ef79b79-576a-47ac-ac57-83a334c7c684" />
 
+This dashboard examines retail sales performance through multiple dimensions, including the top 10 products by revenue, profit by product category, revenue and profit across stores, category-level profit margins, and monthly revenue and profit trends. It enables users to identify high-performing products and stores, compare category profitability, and monitor financial performance over time.
+
+**Key visualisations:**
+- Top 10 products by revenue
+- Profit by product category
+- Revenue and profit by store
+- Profit margin by product category
+- Revenue and profit by product category
+- Monthly revenue and profit trends
+
 ### Inventory Analysis
 
 <img width="1146" height="592" alt="Inventory Analysis Dashboard" src="https://github.com/user-attachments/assets/216e2c56-2830-4b46-815d-6c8ee38703e2" />
 
+This dashboard provides an overview of inventory value, stock availability and inventory distribution across product categories and store locations. It highlights low-stock and out-of-stock records, compares stock levels between stores, and identifies where inventory requires attention. The analysis supports stock monitoring and informed replenishment planning.
+
+**Key visualisations:**
+- Inventory value records
+- Stock on hand records
+- Low-stock records
+- Out-of-stock records
+- Inventory status distribution
+- Inventory value by product category
+- Stock on hand by store
+- Low-stock records by store
+
 ### Business Insights
 
 <img width="1100" height="618" alt="Business Insights Dashboard" src="https://github.com/user-attachments/assets/b5b442b5-d65e-4111-b8a6-356a8a6fff5d" />
+
+This section translates the sales and inventory analysis into practical business insights. It evaluates category performance, compares store performance, examines sales trends and highlights inventory management opportunities. The findings inform recommendations aimed at improving business performance monitoring and inventory management.
+
+**Key focus areas:**
+- Category performance
+- Store performance
+- Sales trends
+- Inventory management
 
 ## 💡 Key Results / Insights
 
