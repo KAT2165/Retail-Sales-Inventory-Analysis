@@ -117,6 +117,8 @@ Key implementations include:
 
 <img width="1148" height="650" alt="Executive Overview Dashboard" src="https://github.com/user-attachments/assets/59392aea-7fcf-4757-a336-dafc9176a57c" />
 
+*Executive Overview Dashboard – Consolidated business KPIs for performance monitoring and decision support.*
+
 ### Sales Performance
 
 <img width="1136" height="650" alt="Sales Performance Dashboard" src="https://github.com/user-attachments/assets/1ef79b79-576a-47ac-ac57-83a334c7c684" />
